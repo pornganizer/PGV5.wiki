@@ -2,7 +2,7 @@ Welcome to the PGV5 wiki!
 
 Mass importing Stars
 
-Create file **stars.json**.  Here is a sample Star. Add more by comma delimiting.
+Create file **stars.json**.  Add any number of stars using the following format.
 
 `[`
  `{`
