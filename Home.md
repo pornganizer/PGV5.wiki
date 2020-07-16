@@ -12,7 +12,7 @@ Create file **stars.json**.  Add any number of stars using the following format.
   `StartDate":"2020-07-24T04:00:00+00:00",`
   `EndDate":"2020-07-14T04:00:00+00:00",`
   `Name":"Kitty Carrera",`
-  `Description":"Cute little thing"`
+  `Description":"Cutie"`
  `},`
  `{`
   `...`
