@@ -1,22 +1,5 @@
-Welcome to the PGV5 wiki!
+Quick Start
 
-Mass importing Stars
+Drag images and videos into the PG center frame.
+Add tags using the Add Tag control in the bottom left.
 
-Create file **stars.json**.  Add any number of stars using the following format.
-
-`[`
- `{`
-  `"BirthDate":"2020-07-14T04:00:00+00:00",`
-  `"Nationality":"Equatorial Guinea",`
-  `"TwitterHandle":"@officalkitty_",`
-  `"StartDate":"2020-07-24T04:00:00+00:00",`
-  `"EndDate":"2020-07-14T04:00:00+00:00",`
-  `"Name":"Kitty Carrera",`
-  `"Description":"Cutie"`
- `},`
- `{`
-  `...`
- `}`
-`]`
-
-Drag file into PG
